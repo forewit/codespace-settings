@@ -1,0 +1,10 @@
+{
+  "name": "Bun Dev Environment",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-22-bullseye",
+  "remoteUser": "node",
+  "postCreateCommand": "curl -fsSL https://bun.sh/install | bash",
+  "containerEnv": {
+    "PATH": "/home/node/.bun/bin:${PATH}"
+  },
+  "updateContentCommand": "bun --version"
+}
